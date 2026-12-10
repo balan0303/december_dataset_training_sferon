@@ -11,17 +11,16 @@ December 2026 UAV Dataset &amp; Model Training — Development of a newly curate
 Görüntü sayısı
 5.607 toplam (train 4.518, valid 564, test 525)
 
-Sınıf sayısı
-3
-
 Etiket formatı
 YOLO (txt)
 
 Etiketleme aracı
 [LabelImg / Roboflow / CVAT]
 
-Train / Val / Test
-4518/564/525
+Train / Val / Test 
+4.518  / 564 / 525
+Veri seti gizlidir ve bu repoda paylaşılmamaktadır.
+Boyut: 5.607 görüntü (4.518 train / 564 valid / 525 test), tek sınıf: `iha`.
 
 Gözlemler:
 Eğitim boyunca kayıplar düzenli düştü (train box loss 1.41 → 0.87, cls loss 2.21 → 0.39),
